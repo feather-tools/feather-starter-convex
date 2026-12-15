@@ -17,7 +17,7 @@ import { applyAuthConfig } from "./auth-config";
 import { scaffoldExamples } from "./scaffold";
 
 const REPO_URL =
-  "https://github.com/siraj-samsudeen/feather-starter-convex.git";
+  "https://github.com/feather-tools/feather-starter-convex.git";
 
 async function main(): Promise<void> {
   const projectName = process.argv[2];

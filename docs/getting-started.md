@@ -61,7 +61,7 @@ Optional:
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/siraj-samsudeen/feather-starter-convex.git my-app
+git clone https://github.com/feather-tools/feather-starter-convex.git my-app
 cd my-app
 npm install
 ```

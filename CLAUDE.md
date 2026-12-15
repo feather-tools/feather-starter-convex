@@ -18,7 +18,7 @@ When designing any feature, config option, or user-facing decision: **infer from
 
 ### Testing Philosophy (Universal)
 
-All tests — backend, frontend, infrastructure, generators, CLI, tooling — must follow the testing philosophy in [`feather-testing-convex/TESTING-PHILOSOPHY.md`](https://github.com/siraj-samsudeen/feather-testing-convex/blob/main/TESTING-PHILOSOPHY.md).
+All tests — backend, frontend, infrastructure, generators, CLI, tooling — must follow the testing philosophy in [`feather-testing-convex/TESTING-PHILOSOPHY.md`](https://github.com/feather-tools/feather-testing-convex/blob/main/TESTING-PHILOSOPHY.md).
 
 **Core principles that apply to ALL test types:**
 - **Test behavior, not implementation** — assert outcomes and state changes, not that specific mocks were called

@@ -1,4 +1,4 @@
-> **Testing philosophy:** See [feather-testing-convex/TESTING-PHILOSOPHY.md](https://github.com/siraj-samsudeen/feather-testing-convex/blob/main/TESTING-PHILOSOPHY.md). This file covers project-specific setup only.
+> **Testing philosophy:** See [feather-testing-convex/TESTING-PHILOSOPHY.md](https://github.com/feather-tools/feather-testing-convex/blob/main/TESTING-PHILOSOPHY.md). This file covers project-specific setup only.
 
 # feather-starter-convex — Testing
 

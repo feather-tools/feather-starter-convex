@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="https://github.com/siraj-samsudeen/feather-starter-convex.git"
+REPO_URL="https://github.com/feather-tools/feather-starter-convex.git"
 
 if [ $# -lt 1 ]; then
   echo "Usage: bash <(curl -s ...) <project-name>"
